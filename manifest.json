@@ -1,12 +1,12 @@
 {
-    "name": "radio_meteor_ramowka",
-    "short_name": "radio_meteor_ramowka",
+    "name": "Ramówka Radia Meteor",
+    "short_name": "Ramówka",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "Ramówka Radia Meteor",
-    "orientation": "portrait-primary",
+    "background_color": "#000000",
+    "theme_color": "#FF6600",
+    "description": "Co i kiedy leci w Radiu Meteor: ramówka na oba tygodnie i audycja na żywo.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
